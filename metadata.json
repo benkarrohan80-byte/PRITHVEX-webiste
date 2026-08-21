@@ -1,0 +1,6 @@
+{
+  "name": "PRITHVEX - Smart Waste Management Platform",
+  "description": "Municipal and citizen smart waste management platform with real-time classification, dynamic route optimization, overflow alerts, and gamified citizen recycling.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
